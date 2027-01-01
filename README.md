@@ -7,3 +7,4 @@ An endless 3D dungeon crawler that plays itself until you take over. Play: https
 - Shrine: 1, 2, 3 to pick a skill, R to reroll. Without a choice, the best one is picked after 20 seconds.
 - Skill info: click a skill icon, or press I.
 - Touch screens: tap once to show the controls.
+- Full screen: F or the corner button. On iPhone, add the page to the home screen.
